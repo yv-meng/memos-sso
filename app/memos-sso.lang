@@ -1,0 +1,181 @@
+[zh-cn]
+name = "Memos Note Hub"
+auth = "Awa"
+descript = "Memos Note Hub: Memos 的 TOS 认证网关、访问审计与 webhook 事件入口；把笔记/评论/资源/标签/用户/登录事件归一化并转发 Notify Hub。"
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/memos-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[zh-hk]
+name = "Memos Note Hub"
+auth = "Awa"
+descript = "Memos Note Hub: Memos 的 TOS 认证网关、访问审计与 webhook 事件入口；把笔记/评论/资源/标签/用户/登录事件归一化并转发 Notify Hub。"
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/memos-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[en-us]
+name = "Memos Note Hub"
+auth = "Awa"
+descript = "Memos Note Hub: TOS-authenticated gateway, access audit and webhook event bridge for Memos. Normalizes memo, comment, resource, tag, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/memos-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[fr-fr]
+name = "Memos Note Hub"
+auth = "Awa"
+descript = "Memos Note Hub: TOS-authenticated gateway, access audit and webhook event bridge for Memos. Normalizes memo, comment, resource, tag, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/memos-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[de-de]
+name = "Memos Note Hub"
+auth = "Awa"
+descript = "Memos Note Hub: TOS-authenticated gateway, access audit and webhook event bridge for Memos. Normalizes memo, comment, resource, tag, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/memos-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[it-it]
+name = "Memos Note Hub"
+auth = "Awa"
+descript = "Memos Note Hub: TOS-authenticated gateway, access audit and webhook event bridge for Memos. Normalizes memo, comment, resource, tag, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/memos-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[es-es]
+name = "Memos Note Hub"
+auth = "Awa"
+descript = "Memos Note Hub: TOS-authenticated gateway, access audit and webhook event bridge for Memos. Normalizes memo, comment, resource, tag, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/memos-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[hu-hu]
+name = "Memos Note Hub"
+auth = "Awa"
+descript = "Memos Note Hub: TOS-authenticated gateway, access audit and webhook event bridge for Memos. Normalizes memo, comment, resource, tag, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/memos-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[ja-jp]
+name = "Memos Note Hub"
+auth = "Awa"
+descript = "Memos Note Hub: Memos 的 TOS 认证网关、访问审计与 webhook 事件入口；把笔记/评论/资源/标签/用户/登录事件归一化并转发 Notify Hub。"
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/memos-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[ko-kr]
+name = "Memos Note Hub"
+auth = "Awa"
+descript = "Memos Note Hub: Memos 的 TOS 认证网关、访问审计与 webhook 事件入口；把笔记/评论/资源/标签/用户/登录事件归一化并转发 Notify Hub。"
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/memos-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[pl-pl]
+name = "Memos Note Hub"
+auth = "Awa"
+descript = "Memos Note Hub: TOS-authenticated gateway, access audit and webhook event bridge for Memos. Normalizes memo, comment, resource, tag, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/memos-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[ru-ru]
+name = "Memos Note Hub"
+auth = "Awa"
+descript = "Memos Note Hub: TOS-authenticated gateway, access audit and webhook event bridge for Memos. Normalizes memo, comment, resource, tag, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/memos-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[tr-tr]
+name = "Memos Note Hub"
+auth = "Awa"
+descript = "Memos Note Hub: TOS-authenticated gateway, access audit and webhook event bridge for Memos. Normalizes memo, comment, resource, tag, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/memos-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[pt-pt]
+name = "Memos Note Hub"
+auth = "Awa"
+descript = "Memos Note Hub: TOS-authenticated gateway, access audit and webhook event bridge for Memos. Normalizes memo, comment, resource, tag, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/memos-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[cs-cz]
+name = "Memos Note Hub"
+auth = "Awa"
+descript = "Memos Note Hub: TOS-authenticated gateway, access audit and webhook event bridge for Memos. Normalizes memo, comment, resource, tag, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/memos-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[da-dk]
+name = "Memos Note Hub"
+auth = "Awa"
+descript = "Memos Note Hub: TOS-authenticated gateway, access audit and webhook event bridge for Memos. Normalizes memo, comment, resource, tag, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/memos-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[nl-nl]
+name = "Memos Note Hub"
+auth = "Awa"
+descript = "Memos Note Hub: TOS-authenticated gateway, access audit and webhook event bridge for Memos. Normalizes memo, comment, resource, tag, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/memos-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[nb-no]
+name = "Memos Note Hub"
+auth = "Awa"
+descript = "Memos Note Hub: TOS-authenticated gateway, access audit and webhook event bridge for Memos. Normalizes memo, comment, resource, tag, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/memos-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[sv-se]
+name = "Memos Note Hub"
+auth = "Awa"
+descript = "Memos Note Hub: TOS-authenticated gateway, access audit and webhook event bridge for Memos. Normalizes memo, comment, resource, tag, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/memos-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[el-gr]
+name = "Memos Note Hub"
+auth = "Awa"
+descript = "Memos Note Hub: TOS-authenticated gateway, access audit and webhook event bridge for Memos. Normalizes memo, comment, resource, tag, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/memos-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[ro-ro]
+name = "Memos Note Hub"
+auth = "Awa"
+descript = "Memos Note Hub: TOS-authenticated gateway, access audit and webhook event bridge for Memos. Normalizes memo, comment, resource, tag, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/memos-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[th-th]
+name = "Memos Note Hub"
+auth = "Awa"
+descript = "Memos Note Hub: TOS-authenticated gateway, access audit and webhook event bridge for Memos. Normalizes memo, comment, resource, tag, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/memos-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[vi-vn]
+name = "Memos Note Hub"
+auth = "Awa"
+descript = "Memos Note Hub: TOS-authenticated gateway, access audit and webhook event bridge for Memos. Normalizes memo, comment, resource, tag, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/memos-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[id-id]
+name = "Memos Note Hub"
+auth = "Awa"
+descript = "Memos Note Hub: TOS-authenticated gateway, access audit and webhook event bridge for Memos. Normalizes memo, comment, resource, tag, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/memos-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[ar-sa]
+name = "Memos Note Hub"
+auth = "Awa"
+descript = "Memos Note Hub: TOS-authenticated gateway, access audit and webhook event bridge for Memos. Normalizes memo, comment, resource, tag, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/memos-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[he-il]
+name = "Memos Note Hub"
+auth = "Awa"
+descript = "Memos Note Hub: TOS-authenticated gateway, access audit and webhook event bridge for Memos. Normalizes memo, comment, resource, tag, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/memos-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
